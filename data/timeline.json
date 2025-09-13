@@ -1,0 +1,30 @@
+[
+  {
+    "event": "B.Sc Admission 2025",
+    "type": "Admission",
+    "stream": "Science",
+    "start_date": "2025-07-01",
+    "end_date": "2025-07-31"
+  },
+  {
+    "event": "B.A. Admission 2025",
+    "type": "Admission",
+    "stream": "Arts",
+    "start_date": "2025-07-05",
+    "end_date": "2025-08-01"
+  },
+  {
+    "event": "State Scholarship Application",
+    "type": "Scholarship",
+    "stream": "All",
+    "start_date": "2025-06-15",
+    "end_date": "2025-07-15"
+  },
+  {
+    "event": "UPSC Civil Services Prelims 2025",
+    "type": "Exam",
+    "stream": "Arts,Commerce,Science",
+    "start_date": "2025-09-01",
+    "end_date": "2025-09-01"
+  }
+]

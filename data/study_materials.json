@@ -1,0 +1,19 @@
+{
+  "Science": [
+    { "title": "Physics Basics eBook", "type": "PDF", "link": "https://example.com/physics.pdf" },
+    { "title": "Introduction to Biology", "type": "Course", "link": "https://coursera.org/biology" },
+    { "title": "Math for Engineers", "type": "PDF", "link": "https://example.com/math.pdf" }
+  ],
+  "Arts": [
+    { "title": "Creative Writing Guide", "type": "PDF", "link": "https://example.com/writing.pdf" },
+    { "title": "History of World Art", "type": "Course", "link": "https://udemy.com/art-history" }
+  ],
+  "Commerce": [
+    { "title": "Basic Accounting", "type": "PDF", "link": "https://example.com/accounting.pdf" },
+    { "title": "Financial Analytics", "type": "Course", "link": "https://coursera.org/finance" }
+  ],
+  "Vocational": [
+    { "title": "Electrician Basics", "type": "PDF", "link": "https://example.com/electrician.pdf" },
+    { "title": "Plumbing Skills", "type": "Course", "link": "https://udemy.com/plumbing" }
+  ]
+}

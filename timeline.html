@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timeline Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { font-family: Arial; background: #f4f4f9; margin: 0; padding: 0; text-align:center; }
+    nav { background:#4CAF50; padding:10px; text-align:center; }
+    nav a { color:white; margin:10px; text-decoration:none; font-weight:bold; }
+    nav a:hover { text-decoration:underline; }
+    h1 { margin-top:20px; color:#333; }
+    .timeline-container { max-width:800px; margin:30px auto; background:white; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1); text-align:left; }
+    .timeline-item { margin-bottom:15px; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="career-roadmap.html">Career Roadmap</a>
+  <a href="colleges.html">Colleges</a>
+  <a href="timeline.html">Timeline</a>
+  <a href="profile.html">Profile</a>
+  <a href="index.html" onclick="logout()">Logout</a>
+</nav>
+
+<h1>Timeline for <span id="studentStream">Your Stream</span></h1>
+
+<div class="timeline-container" id="timelineContainer">
+  <!-- Timeline items inserted here dynamically -->
+</div>
+
+<script src="js/main.js"></script>
+<script>
+const studentStream = localStorage.getItem('recommendedStream') || "Not Set";
+document.getElementById('studentStream').innerText = studentStream;
+
+// Sample timeline data
+const timelineData = {
+  "Science": [
+    { event:"B.Sc Admission", date:"15 July 2025" },
+    { event:"JEE Exam", date:"5 Sept 2025" },
+    { event:"Scholarship Application", date:"1 Aug 2025" }
+  ],
+  "Commerce": [
+    { event:"B.Com Admission", date:"20 July 2025" },
+    { event:"CA Foundation", date:"10 Aug 2025" },
+    { event:"Scholarship Application", date:"1 Aug 2025" }
+  ],
+  "Arts": [
+    { event:"B.A Admission", date:"25 July 2025" },
+    { event:"NDA Exam", date:"15 Sept 2025" },
+    { event:"Scholarship Application", date:"1 Aug 2025" }
+  ],
+  "Vocational": [
+    { event:"Vocational Courses Admission", date:"10 July 2025" },
+    { event:"Skill Competition", date:"1 Oct 2025" }
+  ]
+};
+
+const container = document.getElementById('timelineContainer');
+const timelineItems = timelineData[studentStream] || [];
+
+timelineItems.forEach(item => {
+  const div = document.createElement('div');
+  div.className = 'timeline-item';
+  div.innerHTML = `<strong>${item.event}</strong> - ${item.date}`;
+  container.appendChild(div);
+});
+</script>
+
+</body>
+</html>

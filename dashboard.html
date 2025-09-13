@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Navigation Menu */
+    nav {
+      background: #4CAF50;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-top: 20px;
+    }
+
+    .dashboard-container {
+      max-width: 900px;
+      margin: 30px auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      width: 256px; /* updated */
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card h2 {
+      color: #4CAF50;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      background: #4CAF50;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 5px;
+    }
+
+    .card a:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="career-roadmap.html">Career Roadmap</a>
+    <a href="colleges.html">Colleges</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="profile.html">Profile</a>
+    <a href="index.html" onclick="logout()">Logout</a>
+  </nav>
+
+  <h1>Welcome, <span id="studentName">Student</span>!</h1>
+  <p style="text-align:center;">Your recommended stream: <b><span id="studentStream">Not Set</span></b></p>
+
+  <div class="dashboard-container">
+    <div class="card">
+      <h2>Career Roadmap</h2>
+      <p>See the career options for your stream.</p>
+      <a href="career-roadmap.html">View Roadmap</a>
+    </div>
+
+    <div class="card">
+      <h2>Nearby Colleges</h2>
+      <p>Find government colleges offering courses for you.</p>
+      <a href="colleges.html">Find Colleges</a>
+    </div>
+
+    <div class="card">
+      <h2>Timeline Tracker</h2>
+      <p>Check admission dates, exams, and scholarships.</p>
+      <a href="timeline.html">View Timeline</a>
+    </div>
+
+    <div class="card">
+      <h2>Profile & Study Materials</h2>
+      <p>Access PDFs, courses, and personalized resources.</p>
+      <a href="profile.html">View Profile</a>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

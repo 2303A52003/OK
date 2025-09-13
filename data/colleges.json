@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Government Degree College, Hyderabad",
+    "district": "Hyderabad",
+    "courses": ["B.Sc", "B.A.", "B.Com"],
+    "cutoff": "50%",
+    "facilities": ["Hostel", "Lab", "Library", "Internet"],
+    "medium": "English"
+  },
+  {
+    "name": "Government Degree College, Warangal",
+    "district": "Warangal",
+    "courses": ["B.Sc", "B.A.", "B.Com", "BBA"],
+    "cutoff": "55%",
+    "facilities": ["Hostel", "Lab", "Library"],
+    "medium": "Telugu"
+  },
+  {
+    "name": "Government Degree College, Karimnagar",
+    "district": "Karimnagar",
+    "courses": ["B.Sc", "B.A.", "B.Com"],
+    "cutoff": "50%",
+    "facilities": ["Library", "Internet"],
+    "medium": "English"
+  }
+]

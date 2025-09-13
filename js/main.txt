@@ -1,0 +1,19 @@
+function logout() {
+  localStorage.clear();
+  alert("You have been logged out.");
+}
+function loadStudentInfo() {
+  const name = localStorage.getItem('studentName') || "Student";
+  const stream = localStorage.getItem('recommendedStream') || "Not Set";
+
+  // If a page has placeholders, fill them
+  const nameEl = document.getElementById('studentName');
+  if (nameEl) nameEl.innerText = name;
+
+  const streamEl = document.getElementById('studentStream');
+  if (streamEl) streamEl.innerText = stream;
+}
+
+// Call this when the page loads
+document.addEventListener("DOMContentLoaded", loadStudentInfo);
+
